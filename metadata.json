@@ -1,0 +1,6 @@
+{
+  "name": "StudySprint",
+  "description": "Smart study planner to log sessions, track weekly goals, run focus sprints, review history, and get AI study insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
